@@ -9,6 +9,7 @@ import { LoginServicioSastreriaConfeccionesCreateli } from './SastreriaConfeccio
 import { LoginServicioSastreriaAbarroteriaElAmanecer } from './SastreriaAbarroteriaElAmanecer/Login';
 import { LoginServicioSastreriaFerreteriaLaBendicionOficial } from './SastreriaFerreteriaLaBendicionOficial/Login';
 import { LoginServicioSastreriaMototienda } from './SastreriaMototienda/Login';
+import { LoginServicioSastreriaTallerAutomotrizDeLeon } from './SastreriaTallerAutomotrizDeLeon/Login';
 import { LoginServicioAgenda } from './Agenda/Login';
 import { LoginServicioPuntoVentaPanaderiaPromesaDeDios } from './PuntoVentaPanaderiaPromesaDeDios/Login';
 import { LoginServicioQualityAssuranceProSystem } from './QualityAssuranceProSystem/Login';
@@ -32,6 +33,7 @@ export const AutorizacionInterceptor: HttpInterceptorFn = (Solicitud, Siguiente)
     { url: Entorno.ApiUrlSastreriaAbarroteriaElAmanecer, login: inject(LoginServicioSastreriaAbarroteriaElAmanecer) },
     { url: Entorno.ApiUrlSastreriaFerreteriaLaBendicionOficial, login: inject(LoginServicioSastreriaFerreteriaLaBendicionOficial) },
     { url: Entorno.ApiUrlSastreriaMototienda, login: inject(LoginServicioSastreriaMototienda) },
+    { url: Entorno.ApiUrlSastreriaTallerAutomotrizDeLeon, login: inject(LoginServicioSastreriaTallerAutomotrizDeLeon) },
     { url: Entorno.ApiUrlAgenda, login: inject(LoginServicioAgenda) },
     { url: Entorno.ApiUrlPuntoVentaPanaderiaPromesaDeDios, login: inject(LoginServicioPuntoVentaPanaderiaPromesaDeDios) },
     { url: Entorno.ApiUrlQualityAssuranceProSystem, login: inject(LoginServicioQualityAssuranceProSystem) },

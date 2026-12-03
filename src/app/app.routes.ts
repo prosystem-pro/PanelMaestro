@@ -141,6 +141,23 @@ import { PermisoRolRecursoListadoSastreriaMototiendaComponent } from '../app/Pag
 import { PermisoRolRecursoCrearSastreriaMototiendaComponent } from '../app/Paginas/SastreriaMototienda/PermisoRolRecurso/permiso-rol-recurso-crear/permiso-rol-recurso-crear.component';
 import { PagoSastreriaMototiendaComponent } from '../app/Paginas/SastreriaMototienda/Pago/pago.component';
 import { ListadoSastreriaMototiendaComponent } from '../app/Paginas/SastreriaMototienda/GestionAdmin/listado/listado.component';
+//SASTRERIA TALLER AUTOMOTRIZ DE LEON
+import { InicioSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Inicio/inicio.component';
+import { SidebarSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Sidebar/sidebar.component';
+import { EmpresaListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Empresa/empresa-listado/empresa-listado.component';
+import { EmpresaCrearSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Empresa/empresa-crear/empresa-crear.component';
+import { RolListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Rol/rol-listado/rol-listado.component';
+import { RolCrearSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Rol/rol-crear/rol-crear.component';
+import { UsuarioListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Usuario/usuario-listado/usuario-listado.component';
+import { UsuarioCrearSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Usuario/usuario-crear/usuario-crear.component';
+import { PermisoListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Permiso/permiso-listado/permiso-listado.component';
+import { PermisoCrearSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Permiso/permiso-crear/permiso-crear.component';
+import { RecursoListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Recurso/recurso-listado/recurso-listado.component';
+import { RecursoCrearSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon//Recurso/recurso-crear/recurso-crear.component';
+import { PermisoRolRecursoListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/PermisoRolRecurso/permiso-rol-recurso-listado/permiso-rol-recurso-listado.component';
+import { PermisoRolRecursoCrearSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/PermisoRolRecurso/permiso-rol-recurso-crear/permiso-rol-recurso-crear.component';
+import { PagoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Pago/pago.component';
+import { ListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/GestionAdmin/listado/listado.component';
 
 // ********************** A.G.E.N.D.A ******************************* 
 //AGENDA
@@ -245,6 +262,8 @@ const NombreEmpresaSastreriaConfeccionesCreateli: string = Entorno.NombreEmpresa
 const NombreEmpresaSastreriaAbarroteriaElAmanecer: string = Entorno.NombreEmpresaSastreriaAbarroteriaElAmanecer;
 const NombreEmpresaSastreriaFerreteriaLaBendicionOficial: string = Entorno.NombreEmpresaSastreriaFerreteriaLaBendicionOficial;
 const NombreEmpresaSastreriaMototienda: string = Entorno.NombreEmpresaSastreriaMototienda;
+const NombreEmpresaSastreriaTallerAutomotrizDeLeon: string = Entorno.NombreEmpresaSastreriaTallerAutomotrizDeLeon;
+
 const NombreEmpresaAgenda: string = Entorno.NombreEmpresaAgenda;
 const NombreEmpresaPuntoVentaPanaderiaPromesaDeDios: string = Entorno.NombreEmpresaPuntoVentaPanaderiaPromesaDeDios;
 const NombreEmpresaQualityAssuranceProSystem: string = Entorno.NombreEmpresaQualityAssuranceProSystem;
@@ -392,6 +411,23 @@ export const routes: Routes = [
   { path: `${NombreEmpresaSastreriaMototienda}/permiso-rol-recurso-crear`, component: PermisoRolRecursoCrearSastreriaMototiendaComponent, canActivate: [AutorizacionRuta] },
   { path: `${NombreEmpresaSastreriaMototienda}/pago`, component: PagoSastreriaMototiendaComponent, canActivate: [AutorizacionRuta] },
   { path: `${NombreEmpresaSastreriaMototienda}/listado-gestion-admin`, component: ListadoSastreriaMototiendaComponent, canActivate: [AutorizacionRuta] },
+  //SASTRERIA TALLER AUTOMOTRIZ DE LEON
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/inicio`, component: InicioSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/sidebar`, component: SidebarSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/empresa-listado`, component: EmpresaListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/empresa-crear`, component: EmpresaCrearSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/rol-listado`, component: RolListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/rol-crear`, component: RolCrearSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/usuario-listado`, component: UsuarioListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/usuario-crear`, component: UsuarioCrearSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/permiso-listado`, component: PermisoListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/permiso-crear`, component: PermisoCrearSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/recurso-listado`, component: RecursoListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/recurso-crear`, component: RecursoCrearSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/permiso-rol-recurso-listado`, component: PermisoRolRecursoListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/permiso-rol-recurso-crear`, component: PermisoRolRecursoCrearSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/pago`, component: PagoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/listado-gestion-admin`, component: ListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
 
   // ********************** A.G.E.N.D.A ******************************* 
   //PROTEGIDAS AGENDA

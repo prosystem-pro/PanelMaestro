@@ -17,6 +17,7 @@ import { LoginServicioSastreriaConfeccionesCreateli } from '../../../app/Servici
 import { LoginServicioSastreriaAbarroteriaElAmanecer } from '../../../app/Servicios/SastreriaAbarroteriaElAmanecer/Login';
 import { LoginServicioSastreriaFerreteriaLaBendicionOficial } from '../../../app/Servicios/SastreriaFerreteriaLaBendicionOficial/Login';
 import { LoginServicioSastreriaMototienda } from '../../../app/Servicios/SastreriaMototienda/Login';
+import { LoginServicioSastreriaTallerAutomotrizDeLeon } from '../../../app/Servicios/SastreriaTallerAutomotrizDeLeon/Login';
 import { LoginServicioAgenda } from '../../../app/Servicios/Agenda/Login';
 import { LoginServicioPuntoVentaPanaderiaPromesaDeDios } from '../../../app/Servicios/PuntoVentaPanaderiaPromesaDeDios/Login';
 import { LoginServicioQualityAssuranceProSystem } from '../../../app/Servicios/QualityAssuranceProSystem/Login';
@@ -44,6 +45,7 @@ export class LoginComponent implements OnInit {
   NombreEmpresaSastreriaAbarroteriaElAmanecer: string = Entorno.NombreEmpresaSastreriaAbarroteriaElAmanecer;
   NombreEmpresaSastreriaFerreteriaLaBendicionOficial: string = Entorno.NombreEmpresaSastreriaFerreteriaLaBendicionOficial;
   NombreEmpresaSastreriaMototienda: string = Entorno.NombreEmpresaSastreriaMototienda;
+  NombreEmpresaSastreriaTallerAutomotrizDeLeon: string = Entorno.NombreEmpresaSastreriaTallerAutomotrizDeLeon;
   NombreEmpresaAgenda: string = Entorno.NombreEmpresaAgenda;
   NombreEmpresaPuntoVentaPanaderiaPromesaDeDios: string = Entorno.NombreEmpresaPuntoVentaPanaderiaPromesaDeDios;
   NombreEmpresaQualityAssuranceProSystem: string = Entorno.NombreEmpresaQualityAssuranceProSystem;
@@ -61,6 +63,7 @@ export class LoginComponent implements OnInit {
     private LoginSastreriaAbarroteriaElAmanecer: LoginServicioSastreriaAbarroteriaElAmanecer,
     private LoginSastreriaFerreteriaLaBendicionOficial: LoginServicioSastreriaFerreteriaLaBendicionOficial,
     private LoginSastreriaMototienda: LoginServicioSastreriaMototienda,
+    private LoginSastreriaTallerAutomotrizDeLeon: LoginServicioSastreriaTallerAutomotrizDeLeon,
     private LoginAgenda: LoginServicioAgenda,
     private LoginPuntoVentaPanaderiaPromesaDeDios: LoginServicioPuntoVentaPanaderiaPromesaDeDios,
     private LoginQualityAssuranceProSystem: LoginServicioQualityAssuranceProSystem,
@@ -112,6 +115,9 @@ export class LoginComponent implements OnInit {
       case this.NombreEmpresaSastreriaMototienda:
         ServicioLogin = this.LoginSastreriaMototienda.Login(usuario, clave);
         break;
+      case this.NombreEmpresaSastreriaTallerAutomotrizDeLeon:
+        ServicioLogin = this.LoginSastreriaTallerAutomotrizDeLeon.Login(usuario, clave);
+        break;
       case this.NombreEmpresaAgenda:
         ServicioLogin = this.LoginAgenda.Login(usuario, clave);
         break;
@@ -149,6 +155,7 @@ export class LoginComponent implements OnInit {
               case this.NombreEmpresaSastreriaAbarroteriaElAmanecer:
               case this.NombreEmpresaSastreriaFerreteriaLaBendicionOficial:
               case this.NombreEmpresaSastreriaMototienda:
+              case this.NombreEmpresaSastreriaTallerAutomotrizDeLeon:
               case this.NombreEmpresaAgenda:
               case this.NombreEmpresaPuntoVentaPanaderiaPromesaDeDios:
               case this.NombreEmpresaQualityAssuranceProSystem:

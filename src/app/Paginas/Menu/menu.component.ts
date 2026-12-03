@@ -13,6 +13,7 @@ import { PagoServicioSastreriaConfeccionesCreateli } from '../../Servicios/Sastr
 import { PagoServicioSastreriaAbarroteriaElAmanecer } from '../../Servicios/SastreriaAbarroteriaElAmanecer/PagoServicio';
 import { PagoServicioSastreriaFerreteriaLaBendicionOficial } from '../../Servicios/SastreriaFerreteriaLaBendicionOficial/PagoServicio';
 import { PagoServicioSastreriaMototienda } from '../../Servicios/SastreriaMototienda/PagoServicio';
+import { PagoServicioSastreriaTallerAutomotrizDeLeon } from '../../Servicios/SastreriaTallerAutomotrizDeLeon/PagoServicio';
 // ********************** A.G.E.N.D.A ******************************* 
 import { PagoServicioAgenda } from '../../Servicios/Agenda/PagoServicio';
 // ********************** P.U.N.T.O.V.E.N.T.A *********************** 
@@ -34,6 +35,8 @@ import { InformacionBd_ServicioSastreriaConfeccionesCreateli } from '../../Servi
 import { InformacionBd_ServicioSastreriaAbarroteriaElAmanecer } from '../../Servicios/SastreriaAbarroteriaElAmanecer/InformacionBd_Servicio';
 import { InformacionBd_ServicioSastreriaFerreteriaLaBendicionOficial } from '../../Servicios/SastreriaFerreteriaLaBendicionOficial/InformacionBd_Servicio';
 import { InformacionBd_ServicioSastreriaMototienda } from '../../Servicios/SastreriaMototienda/InformacionBd_Servicio';
+import { InformacionBd_ServicioSastreriaTallerAutomotrizDeLeon } from '../../Servicios/SastreriaTallerAutomotrizDeLeon/InformacionBd_Servicio';
+
 // ********************** A.G.E.N.D.A ******************************* 
 import { InformacionBd_ServicioAgenda } from '../../Servicios/Agenda/InformacionBd_Servicio';
 // ********************** P.U.N.T.O.V.E.N.T.A *********************** 
@@ -117,6 +120,13 @@ export class MenuComponent {
   AnioSeleccionadoSastreriaMototienda = new Date().getFullYear();
   PaginaSastreriaMototienda: number = 0;
   InformacionBdSastreriaMototienda: any = null;
+    //SASTRERIA TALLER AUTOMOTRIZ DE LEON
+  NombreEmpresaSastreriaTallerAutomotrizDeLeon: string = Entorno.NombreEmpresaSastreriaTallerAutomotrizDeLeon;
+  LogoEmpresaSastreriaTallerAutomotrizDeLeon: string = Entorno.LogoSastreriaTallerAutomotrizDeLeon;
+  ResumenPagosSastreriaTallerAutomotrizDeLeon: any = null;
+  AnioSeleccionadoSastreriaTallerAutomotrizDeLeon = new Date().getFullYear();
+  PaginaSastreriaTallerAutomotrizDeLeon: number = 0;
+  InformacionBdSastreriaTallerAutomotrizDeLeon: any = null;
   // ********************** A.G.E.N.D.A *******************************
   //AGENDA
   NombreEmpresaAgenda: string = Entorno.NombreEmpresaAgenda;
@@ -168,6 +178,7 @@ export class MenuComponent {
   VisorSastreriaAbarroteriaElAmanecer = false;
   VisorSastreriaFerreteriaLaBendicionOficial = false;
   VisorSastreriaMototienda = false;
+  VisorSastreriaTallerAutomotrizDeLeon = false;
   VisorAgenda = false;
   VisorPuntoVentaPanaderiaPromesaDeDios = false;
   VisorQualityAssuranceProSystem = false;
@@ -186,6 +197,7 @@ export class MenuComponent {
     private PagoServicioSastreriaAbarroteriaElAmanecer: PagoServicioSastreriaAbarroteriaElAmanecer,
     private PagoServicioSastreriaFerreteriaLaBendicionOficial: PagoServicioSastreriaFerreteriaLaBendicionOficial,
     private PagoServicioSastreriaMototienda: PagoServicioSastreriaMototienda,
+    private PagoServicioSastreriaTallerAutomotrizDeLeon: PagoServicioSastreriaTallerAutomotrizDeLeon,
     private PagoServicioAgenda: PagoServicioAgenda,
     private PagoServicioPuntoVentaPanaderiaPromesaDeDios: PagoServicioPuntoVentaPanaderiaPromesaDeDios,
     private PagoServicioQualityAssuranceProSystem: PagoServicioQualityAssuranceProSystem,
@@ -200,6 +212,7 @@ export class MenuComponent {
     private InformacionBd_ServicioSastreriaAbarroteriaElAmanecer: InformacionBd_ServicioSastreriaAbarroteriaElAmanecer,
     private InformacionBd_ServicioSastreriaFerreteriaLaBendicionOficial: InformacionBd_ServicioSastreriaFerreteriaLaBendicionOficial,
     private InformacionBd_ServicioSastreriaMototienda: InformacionBd_ServicioSastreriaMototienda,
+    private InformacionBd_ServicioSastreriaTallerAutomotrizDeLeon: InformacionBd_ServicioSastreriaTallerAutomotrizDeLeon,
     private InformacionBd_ServicioAgenda: InformacionBd_ServicioAgenda,
     private InformacionBd_ServicioPuntoVentaPanaderiaPromesaDeDios: InformacionBd_ServicioPuntoVentaPanaderiaPromesaDeDios,
     private InformacionBd_ServicioQualityAssuranceProSystem: InformacionBd_ServicioQualityAssuranceProSystem,
@@ -216,6 +229,7 @@ export class MenuComponent {
     this.CargarResumenPagosSastreriaAbarroteriaElAmanecer(this.AnioSeleccionadoSastreriaAbarroteriaElAmanecer);
     this.CargarResumenPagosSastreriaFerreteriaLaBendicionOficial(this.AnioSeleccionadoSastreriaFerreteriaLaBendicionOficial);
     this.CargarResumenPagosSastreriaMototienda(this.AnioSeleccionadoSastreriaMototienda);
+    this.CargarResumenPagosSastreriaTallerAutomotrizDeLeon(this.AnioSeleccionadoSastreriaTallerAutomotrizDeLeon);
     this.CargarResumenPagosAgenda(this.AnioSeleccionadoAgenda);
     this.CargarResumenPagosPuntoVentaPanaderiaPromesaDeDios(this.AnioSeleccionadoPuntoVentaPanaderiaPromesaDeDios);
     this.CargarResumenPagosQualityAssuranceProSystem(this.AnioSeleccionadoQualityAssuranceProSystem);
@@ -230,6 +244,7 @@ export class MenuComponent {
     this.CargarInformacionBdSastreriaAbarroteriaElAmanecer();
     this.CargarInformacionBdSastreriaFerreteriaLaBendicionOficial();
     this.CargarInformacionBdSastreriaMototienda();
+    this.CargarInformacionBdSastreriaTallerAutomotrizDeLeon();
     this.CargarInformacionBdAgenda();
     this.CargarInformacionBdPuntoVentaPanaderiaPromesaDeDios();
     this.CargarInformacionBdQualityAssuranceProSystem();
@@ -256,6 +271,7 @@ export class MenuComponent {
       this.VisorSastreriaAbarroteriaElAmanecer =
       this.VisorSastreriaFerreteriaLaBendicionOficial =
       this.VisorSastreriaMototienda =
+      this.VisorSastreriaTallerAutomotrizDeLeon =
       this.VisorAgenda =
       this.VisorPuntoVentaPanaderiaPromesaDeDios =
       this.VisorQualityAssuranceProSystem =
@@ -596,6 +612,47 @@ export class MenuComponent {
     });
   }
 
+    //SASTRERIA TALLER AUTOMOTRIZ DE LEON
+  CargarResumenPagosSastreriaTallerAutomotrizDeLeon(anio: number) {
+    this.PagoServicioSastreriaTallerAutomotrizDeLeon.ObtenerResumenGeneralPagos(anio).subscribe({
+      next: (Respuesta) => {
+        this.ResumenPagosSastreriaTallerAutomotrizDeLeon = Respuesta.data;
+      },
+      error: (error) => {
+        this.Spinner = false;
+        const tipo = error?.error?.tipo;
+        const mensaje =
+          error?.error?.error?.message ||
+          error?.error?.message ||
+          'Ocurrió un error inesperado.';
+        if (tipo === 'Alerta') {
+          this.Alerta.MostrarAlerta(mensaje);
+        } else {
+          this.Alerta.MostrarError({ error: { message: mensaje } });
+        }
+      }
+    });
+  }
+  CargarInformacionBdSastreriaTallerAutomotrizDeLeon() {
+    this.InformacionBd_ServicioSastreriaTallerAutomotrizDeLeon.ObtenerBd().subscribe({
+      next: (Respuesta) => {
+        this.InformacionBdSastreriaTallerAutomotrizDeLeon = Respuesta.data;
+      },
+      error: (error) => {
+        this.Spinner = false;
+        const tipo = error?.error?.tipo;
+        const mensaje =
+          error?.error?.error?.message ||
+          error?.error?.message ||
+          'Ocurrió un error inesperado.';
+        if (tipo === 'Alerta') {
+          this.Alerta.MostrarAlerta(mensaje);
+        } else {
+          this.Alerta.MostrarError({ error: { message: mensaje } });
+        }
+      }
+    });
+  }
   // ********************** A.G.E.N.D.A ******************************* 
   //AGENDA
   CargarResumenPagosAgenda(anio: number) {

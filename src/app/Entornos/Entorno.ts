@@ -43,6 +43,11 @@ export const Entorno = {
    ApiUrlSastreriaMototienda: 'http://localhost:1433/api/',
    ApiUrlGenerarModeloSastreriaMototienda: 'http://localhost:1433/api/generar-modelos',
    LogoSastreriaMototienda: 'LogoSastreriaMototienda.ico',
+   //SASTRERIA TALLER AUTOMOTRIZ DE LEON
+   NombreEmpresaSastreriaTallerAutomotrizDeLeon: 'SastreriaTallerAutomotrizDeLeon',
+   ApiUrlSastreriaTallerAutomotrizDeLeon: 'http://localhost:1433/api/',
+   ApiUrlGenerarModeloSastreriaTallerAutomotrizDeLeon: 'http://localhost:1433/api/generar-modelos',
+   LogoSastreriaTallerAutomotrizDeLeon: 'LogoSastreriaTallerAutomotrizDeLeon.ico',
    // ********************** A.G.E.N.D.A ******************************* 
    //AGENDA
    NombreEmpresaAgenda: 'Agenda',
