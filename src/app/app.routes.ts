@@ -159,6 +159,24 @@ import { PermisoRolRecursoCrearSastreriaTallerAutomotrizDeLeonComponent } from '
 import { PagoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/Pago/pago.component';
 import { ListadoSastreriaTallerAutomotrizDeLeonComponent } from '../app/Paginas/SastreriaTallerAutomotrizDeLeon/GestionAdmin/listado/listado.component';
 
+//SASTRERIA FERRETERIA EL MISMO PRECIO
+import { InicioSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Inicio/inicio.component';
+import { SidebarSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Sidebar/sidebar.component';
+import { EmpresaListadoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Empresa/empresa-listado/empresa-listado.component';
+import { EmpresaCrearSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Empresa/empresa-crear/empresa-crear.component';
+import { RolListadoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Rol/rol-listado/rol-listado.component';
+import { RolCrearSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Rol/rol-crear/rol-crear.component';
+import { UsuarioListadoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Usuario/usuario-listado/usuario-listado.component';
+import { UsuarioCrearSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Usuario/usuario-crear/usuario-crear.component';
+import { PermisoListadoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Permiso/permiso-listado/permiso-listado.component';
+import { PermisoCrearSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Permiso/permiso-crear/permiso-crear.component';
+import { RecursoListadoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Recurso/recurso-listado/recurso-listado.component';
+import { RecursoCrearSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio//Recurso/recurso-crear/recurso-crear.component';
+import { PermisoRolRecursoListadoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/PermisoRolRecurso/permiso-rol-recurso-listado/permiso-rol-recurso-listado.component';
+import { PermisoRolRecursoCrearSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/PermisoRolRecurso/permiso-rol-recurso-crear/permiso-rol-recurso-crear.component';
+import { PagoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/Pago/pago.component';
+import { ListadoSastreriaFerreteriaElMismoPrecioComponent } from '../app/Paginas/SastreriaFerreteriaElMismoPrecio/GestionAdmin/listado/listado.component';
+
 // ********************** A.G.E.N.D.A ******************************* 
 //AGENDA
 import { InicioAgendaComponent } from '../app/Paginas/Agenda/Inicio/inicio.component';
@@ -279,6 +297,7 @@ const NombreEmpresaSastreriaAbarroteriaElAmanecer: string = Entorno.NombreEmpres
 const NombreEmpresaSastreriaFerreteriaLaBendicionOficial: string = Entorno.NombreEmpresaSastreriaFerreteriaLaBendicionOficial;
 const NombreEmpresaSastreriaMototienda: string = Entorno.NombreEmpresaSastreriaMototienda;
 const NombreEmpresaSastreriaTallerAutomotrizDeLeon: string = Entorno.NombreEmpresaSastreriaTallerAutomotrizDeLeon;
+const NombreEmpresaSastreriaFerreteriaElMismoPrecio: string = Entorno.NombreEmpresaSastreriaFerreteriaElMismoPrecio;
 
 const NombreEmpresaAgenda: string = Entorno.NombreEmpresaAgenda;
 const NombreEmpresaPuntoVentaPanaderiaPromesaDeDios: string = Entorno.NombreEmpresaPuntoVentaPanaderiaPromesaDeDios;
@@ -445,6 +464,24 @@ export const routes: Routes = [
   { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/permiso-rol-recurso-crear`, component: PermisoRolRecursoCrearSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
   { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/pago`, component: PagoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
   { path: `${NombreEmpresaSastreriaTallerAutomotrizDeLeon}/listado-gestion-admin`, component: ListadoSastreriaTallerAutomotrizDeLeonComponent, canActivate: [AutorizacionRuta] },
+ //SASTRERIA FERRETERIA EL MISMO PRECIO
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/inicio`, component: InicioSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/sidebar`, component: SidebarSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/empresa-listado`, component: EmpresaListadoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/empresa-crear`, component: EmpresaCrearSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/rol-listado`, component: RolListadoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/rol-crear`, component: RolCrearSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/usuario-listado`, component: UsuarioListadoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/usuario-crear`, component: UsuarioCrearSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/permiso-listado`, component: PermisoListadoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/permiso-crear`, component: PermisoCrearSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/recurso-listado`, component: RecursoListadoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/recurso-crear`, component: RecursoCrearSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/permiso-rol-recurso-listado`, component: PermisoRolRecursoListadoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/permiso-rol-recurso-crear`, component: PermisoRolRecursoCrearSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/pago`, component: PagoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+  { path: `${NombreEmpresaSastreriaFerreteriaElMismoPrecio}/listado-gestion-admin`, component: ListadoSastreriaFerreteriaElMismoPrecioComponent, canActivate: [AutorizacionRuta] },
+
 
   // ********************** A.G.E.N.D.A ******************************* 
   //PROTEGIDAS AGENDA

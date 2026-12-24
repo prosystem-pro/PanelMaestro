@@ -9,7 +9,9 @@ import { LoginServicioSastreriaConfeccionesCreateli } from '../Servicios/Sastrer
 import { LoginServicioSastreriaAbarroteriaElAmanecer } from '../Servicios/SastreriaAbarroteriaElAmanecer/Login';
 import { LoginServicioSastreriaFerreteriaLaBendicionOficial } from '../Servicios/SastreriaFerreteriaLaBendicionOficial/Login';
 import { LoginServicioSastreriaMototienda } from '../Servicios/SastreriaMototienda/Login';
-import { LoginServicioSastreriaTallerAutomotrizDeLeon } from '../Servicios/SastreriaTallerAutomotrizDeLeon/Login';import { LoginServicioAgenda } from '../Servicios/Agenda/Login';
+import { LoginServicioAgenda } from '../Servicios/Agenda/Login';
+import { LoginServicioSastreriaTallerAutomotrizDeLeon } from '../Servicios/SastreriaTallerAutomotrizDeLeon/Login';
+import { LoginServicioSastreriaFerreteriaElMismoPrecio } from '../Servicios/SastreriaFerreteriaElMismoPrecio/Login';
 import { LoginServicioPuntoVentaPanaderiaPromesaDeDios } from '../Servicios/PuntoVentaPanaderiaPromesaDeDios/Login';
 import { LoginServicioPuntoVentaVendedorDemo } from '../Servicios/PuntoVentaVendedorDemo/Login';
 import { LoginServicioQualityAssuranceProSystem } from '../Servicios/QualityAssuranceProSystem/Login';
@@ -32,6 +34,7 @@ export class AutorizacionRuta implements CanActivate {
     private LoginSastreriaFerreteriaLaBendicionOficial: LoginServicioSastreriaFerreteriaLaBendicionOficial,
     private LoginSastreriaMototienda: LoginServicioSastreriaMototienda,
     private LoginSastreriaTallerAutomotrizDeLeon: LoginServicioSastreriaTallerAutomotrizDeLeon,
+    private LoginSastreriaFerreteriaElMismoPrecio: LoginServicioSastreriaFerreteriaElMismoPrecio,
     private LoginAgenda: LoginServicioAgenda,
     private LoginPuntoVentaPanaderiaPromesaDeDios: LoginServicioPuntoVentaPanaderiaPromesaDeDios,
     private LoginPuntoVentaVendedorDemo: LoginServicioPuntoVentaVendedorDemo,
@@ -55,6 +58,7 @@ export class AutorizacionRuta implements CanActivate {
     const NombreEmpresaSastreriaFerreteriaLaBendicionOficial: string = Entorno.NombreEmpresaSastreriaFerreteriaLaBendicionOficial;
     const NombreEmpresaSastreriaMototienda: string = Entorno.NombreEmpresaSastreriaMototienda;
     const NombreEmpresaSastreriaTallerAutomotrizDeLeon: string = Entorno.NombreEmpresaSastreriaTallerAutomotrizDeLeon;
+    const NombreEmpresaSastreriaFerreteriaElMismoPrecio: string = Entorno.NombreEmpresaSastreriaFerreteriaElMismoPrecio;
     const NombreEmpresaAgenda: string = Entorno.NombreEmpresaAgenda;
     const NombreEmpresaPuntoVentaPanaderiaPromesaDeDios: string = Entorno.NombreEmpresaPuntoVentaPanaderiaPromesaDeDios;
     const NombreEmpresaPuntoVentaVendedorDemo: string = Entorno.NombreEmpresaPuntoVentaVendedorDemo;
@@ -142,6 +146,16 @@ export class AutorizacionRuta implements CanActivate {
         return false;
       }
     }
+    if (url.includes(`/${NombreEmpresaSastreriaFerreteriaElMismoPrecio}`)) {
+      if (this.LoginSastreriaFerreteriaElMismoPrecio.ValidarToken()) {
+        return true;
+      } else {
+        this.LoginSastreriaFerreteriaElMismoPrecio.EliminarToken();
+        this.router.navigate(['/menu']);
+        return false;
+      }
+    }
+
     if (url.includes(`/${NombreEmpresaAgenda}`)) {
       if (this.LoginAgenda.ValidarToken()) {
         return true;
@@ -169,7 +183,7 @@ export class AutorizacionRuta implements CanActivate {
         return false;
       }
     }
-    
+
     if (url.includes(`/${NombreEmpresaQualityAssuranceProSystem}`)) {
       if (this.LoginQualityAssuranceProSystem.ValidarToken()) {
         return true;

@@ -48,6 +48,11 @@ export const Entorno = {
    ApiUrlSastreriaTallerAutomotrizDeLeon: 'https://sastreria-tallerautomotrizdeleon-api-production.up.railway.app/api/',
    ApiUrlGenerarModeloSastreriaTallerAutomotrizDeLeon: 'https://sastreria-tallerautomotrizdeleon-api-production.up.railway.app/api/generar-modelos',
    LogoSastreriaTallerAutomotrizDeLeon: 'LogoSastreriaTallerAutomotrizDeLeon.ico',
+   //SASTRERIA FERRETERIA EL MISMO PRECIO
+   NombreEmpresaSastreriaFerreteriaElMismoPrecio: 'SastreriaFerreteriaElMismoPrecio',
+   ApiUrlSastreriaFerreteriaElMismoPrecio: 'https://sastreria-ferreteriaelmismoprecio-api-production.up.railway.app/api/',
+   ApiUrlGenerarModeloSastreriaFerreteriaElMismoPrecio: 'https://sastreria-ferreteriaelmismoprecio-api-production.up.railway.app/api/generar-modelos',
+   LogoSastreriaFerreteriaElMismoPrecio: 'LogoSastreriaFerreteriaElMismoPrecio.ico',
 
    // ********************** A.G.E.N.D.A ******************************* 
    //AGENDA

@@ -18,6 +18,7 @@ import { LoginServicioSastreriaAbarroteriaElAmanecer } from '../../../app/Servic
 import { LoginServicioSastreriaFerreteriaLaBendicionOficial } from '../../../app/Servicios/SastreriaFerreteriaLaBendicionOficial/Login';
 import { LoginServicioSastreriaMototienda } from '../../../app/Servicios/SastreriaMototienda/Login';
 import { LoginServicioSastreriaTallerAutomotrizDeLeon } from '../../../app/Servicios/SastreriaTallerAutomotrizDeLeon/Login';
+import { LoginServicioSastreriaFerreteriaElMismoPrecio } from '../../../app/Servicios/SastreriaFerreteriaElMismoPrecio/Login';
 import { LoginServicioAgenda } from '../../../app/Servicios/Agenda/Login';
 import { LoginServicioPuntoVentaPanaderiaPromesaDeDios } from '../../../app/Servicios/PuntoVentaPanaderiaPromesaDeDios/Login';
 import { LoginServicioPuntoVentaVendedorDemo } from '../../../app/Servicios/PuntoVentaVendedorDemo/Login';
@@ -47,6 +48,7 @@ export class LoginComponent implements OnInit {
   NombreEmpresaSastreriaFerreteriaLaBendicionOficial: string = Entorno.NombreEmpresaSastreriaFerreteriaLaBendicionOficial;
   NombreEmpresaSastreriaMototienda: string = Entorno.NombreEmpresaSastreriaMototienda;
   NombreEmpresaSastreriaTallerAutomotrizDeLeon: string = Entorno.NombreEmpresaSastreriaTallerAutomotrizDeLeon;
+  NombreEmpresaSastreriaFerreteriaElMismoPrecio: string = Entorno.NombreEmpresaSastreriaFerreteriaElMismoPrecio;
   NombreEmpresaAgenda: string = Entorno.NombreEmpresaAgenda;
   NombreEmpresaPuntoVentaPanaderiaPromesaDeDios: string = Entorno.NombreEmpresaPuntoVentaPanaderiaPromesaDeDios;
   NombreEmpresaPuntoVentaVendedorDemo: string = Entorno.NombreEmpresaPuntoVentaVendedorDemo;
@@ -66,6 +68,7 @@ export class LoginComponent implements OnInit {
     private LoginSastreriaFerreteriaLaBendicionOficial: LoginServicioSastreriaFerreteriaLaBendicionOficial,
     private LoginSastreriaMototienda: LoginServicioSastreriaMototienda,
     private LoginSastreriaTallerAutomotrizDeLeon: LoginServicioSastreriaTallerAutomotrizDeLeon,
+    private LoginSastreriaFerreteriaElMismoPrecio: LoginServicioSastreriaFerreteriaElMismoPrecio,
     private LoginAgenda: LoginServicioAgenda,
     private LoginPuntoVentaPanaderiaPromesaDeDios: LoginServicioPuntoVentaPanaderiaPromesaDeDios,
     private LoginPuntoVentaVendedorDemo: LoginServicioPuntoVentaVendedorDemo,
@@ -121,6 +124,9 @@ export class LoginComponent implements OnInit {
       case this.NombreEmpresaSastreriaTallerAutomotrizDeLeon:
         ServicioLogin = this.LoginSastreriaTallerAutomotrizDeLeon.Login(usuario, clave);
         break;
+      case this.NombreEmpresaSastreriaFerreteriaElMismoPrecio:
+        ServicioLogin = this.LoginSastreriaFerreteriaElMismoPrecio.Login(usuario, clave);
+        break;
       case this.NombreEmpresaAgenda:
         ServicioLogin = this.LoginAgenda.Login(usuario, clave);
         break;
@@ -162,6 +168,7 @@ export class LoginComponent implements OnInit {
               case this.NombreEmpresaSastreriaFerreteriaLaBendicionOficial:
               case this.NombreEmpresaSastreriaMototienda:
               case this.NombreEmpresaSastreriaTallerAutomotrizDeLeon:
+              case this.NombreEmpresaSastreriaFerreteriaElMismoPrecio:
               case this.NombreEmpresaAgenda:
               case this.NombreEmpresaPuntoVentaPanaderiaPromesaDeDios:
               case this.NombreEmpresaPuntoVentaVendedorDemo:
